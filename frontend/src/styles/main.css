@@ -1,0 +1,106 @@
+:root {
+  --bg-light: #EEF5E1;
+  --bg-mid: #9FB89A;
+  --bg-dark: #6F8A6D;
+  --bg-footer: #3E4C54;
+  --text-dark: #1F2A24;
+  --white: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+button {
+  background: var(--bg-dark);
+  color: var(--white);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+.page-center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.button-row {
+  display: flex;
+  gap: 30px;
+  margin-top: 30px;
+}
+.auth-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  width: 320px;
+}
+.chat-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px;
+}
+
+.chat-box {
+  background: var(--white);
+  border-radius: 8px;
+  padding: 16px;
+  height: 400px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.chat-msg {
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  max-width: 70%;
+}
+
+.chat-msg.bot {
+  background: var(--bg-mid);
+}
+
+.chat-msg.user {
+  background: var(--bg-dark);
+  color: var(--white);
+  margin-left: auto;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+}
+.admin-container {
+  padding: 30px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background: var(--bg-dark);
+  color: var(--white);
+  text-align: left;
+}
